@@ -1,0 +1,8 @@
+body {
+    background-color: #ffc7d2;
+}
+.boxes {
+    width: 200px;
+    height: 200px;
+    float: left;
+}
